@@ -1,0 +1,54 @@
+APACANAL PERIȘORU • PILOT INDEPENDENT 0.5
+=========================================
+Program de test, cu date fictive, fără conectare la ChatGPT.
+NU utiliza date personale, facturi fiscale, acte sau informații oficiale.
+
+PRIMA UTILIZARE - Windows (laptop sau calculator)
+1. Extrage complet arhiva ZIP într-un dosar pe calculatorul tău.
+2. Instalează Node.js 24 LTS (https://nodejs.org/) dacă nu este instalat.
+3. Dublu click pe porneste_windows.bat.
+4. La prima pornire apare contul admin_demo și o parolă aleatorie.
+   Salvează parola în managerul tău de parole. Nu o posta și nu utiliza data nașterii.
+   La pornirile următoare parola nu este regenerată.
+5. În Chrome sau Edge deschide http://127.0.0.1:8080
+6. Introdu utilizatorul și parola. Datele de test apar în panoul managerial.
+7. Lasă fereastra de comandă deschisă cât timp folosești aplicația.
+
+Linux/macOS: Node.js 24; în terminal, rulează sh porneste_linux_mac.sh.
+
+Serverul ascultă exclusiv pe calculatorul pe care rulează.
+Acest pachet NU se poate deschide direct pe telefon și NU a fost publicat online.
+Pentru acces de pe telefon va urma o instalare pe un server instituțional aprobat.
+Parola nu este prestabilită și nu este inclusă în arhivă.
+Vezi README.md pentru administrare, backup, teste și condiții de producție.
+
+HARTĂ ȘI EXCEL
+Deschide această secțiune din meniul aplicației după autentificare.
+Ca administrator, alege Model_Apometre.xlsx și confirmă importul.
+Cele două rânduri sunt fictive. În registru sunt deja 4 exemple demo.
+Caută EX-002 sub hartă și apasă Poziționează, apoi apasă pe hartă și confirmă.
+Alege Apă, Canalizare sau Ambele pentru a marca străzi. Apasă pe hartă
+la capete și cotituri, apoi Termină și scrie numele străzii.
+Folosește poziții orientative, exclusiv pentru testare. Nu utiliza pentru săpături.
+Fundalul necesită internet. OpenStreetMap primește cererile de imagini pentru
+zona vizualizată. Aplicația citește Excel local, fără să trimită tabelul la OSM.
+Importă numai modele de încredere, maximum 3 MB, 2.000 de rânduri, prima foaie.
+Nu schimba anteturile. Scrie codul și seria ca text. Numărul poate lipsi.
+Coordonatele GPS sunt în grade zecimale, latitudine și longitudine.
+La reimport se păstrează perechea cod-serie. Se actualizează satul, strada,
+numărul și serviciul. Coordonatele complete înlocuiesc poziția salvată.
+Coordonatele goale păstrează poziția. Rândurile omise nu se șterg.
+Noile fișe au index inițial 0 și statut În pregătire.
+Personalul tehnic poate poziționa apometre și desena, auditorul poate consulta.
+Pentru testare separată de v0.3 extrage într-un dosar nou. Registrul vechi
+nu se transferă automat. Nu suprascrie baza de date anterioară.
+
+SITUAȚIA PE STRADĂ • 0.5
+În Hartă și Excel alege satul și strada din listă sau apasă pe un punct
+ori pe un tronson cu aceeași denumire. Poți selecta și străzi fără coordonate.
+Modelul vechi rămâne compatibil. Cele trei coloane noi sunt opționale.
+Gospodarie, Bransament și Contract conțin coduri distincte, nu cantități.
+Dacă două contoare au același contract, treci același cod pe ambele rânduri.
+La reimport, celulele goale din aceste coloane păstrează codurile salvate.
+Pentru ștergerea unui cod folosește editarea fișei din Utilizatori.
+Rezultatele descriu doar fișele din registru și acoperă întreaga perioadă.
