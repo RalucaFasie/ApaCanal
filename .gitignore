@@ -1,0 +1,12 @@
+data/
+*.sqlite*
+*.db*
+.env*
+*.log
+node_modules/
+backups/
+*.xlsx
+!Model_Apometre.xlsx
+*.csv
+*.zip
+.DS_Store
